@@ -4,546 +4,715 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>THE PRIOR LEATHER | Crafted for Distinction</title>
-<meta name="description" content="Discover premium leather jackets, ladies bags and accessories by THE PRIOR LEATHER. Crafted for distinction.">
+<meta name="theme-color" content="#11100e">
+<meta name="description" content="THE PRIOR LEATHER - Premium men's and women's leather jackets, luxury leather bags and wallets. Crafted for distinction.">
+<title>THE PRIOR LEATHER | Crafted For Distinction</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root{
- --black:#100e0b;
- --dark:#19140f;
- --gold:#c6a36b;
- --lightgold:#e8d2a5;
- --white:#f5eee3;
- --muted:#b5a794;
+ --black:#11100e;
+ --dark:#191714;
+ --gold:#c5a46d;
+ --cream:#eee9df;
+ --muted:#aaa39a;
+ --line:rgba(197,164,109,.25);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--black);color:var(--white);font-family:Montserrat,sans-serif}
-a{text-decoration:none;color:inherit}
-button{cursor:pointer;font-family:inherit}
-.topbar{background:#281e14;color:var(--lightgold);text-align:center;padding:11px;font-size:10px;letter-spacing:3px}
-header{position:sticky;top:0;z-index:100;background:rgba(16,14,11,.97);border-bottom:1px solid #5c462c}
-.nav{max-width:1300px;margin:auto;padding:17px 25px;display:flex;align-items:center;justify-content:space-between}
-.logo{display:flex;align-items:center;gap:12px}
-.logo-icon{border:1px solid var(--gold);color:var(--gold);width:45px;height:45px;display:grid;place-items:center;font-family:Georgia;font-size:28px}
-.logo h2{font-family:"Cormorant Garamond",serif;letter-spacing:3px;font-size:23px}
-.logo small{display:block;color:var(--gold);letter-spacing:3px;font-size:9px;margin-top:3px}
-.nav-links{display:flex;gap:18px;align-items:center}
-.nav-links a{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#e8ddce}
-.nav-links a:hover{color:var(--gold)}
-.menu-btn{display:none;background:none;border:1px solid var(--gold);color:var(--gold);padding:9px 13px}
-.hero{min-height:650px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(0,0,0,.92),rgba(0,0,0,.55),rgba(0,0,0,.15)),url("https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=2000&q=90") center/cover}
-.hero-content{max-width:1250px;margin:auto;padding:70px 7%;width:100%}
-.gold-text{color:var(--gold);letter-spacing:5px;font-size:11px;text-transform:uppercase}
-.hero h1{font-family:"Cormorant Garamond",serif;font-size:clamp(55px,8vw,100px);line-height:.95;margin:25px 0;max-width:750px;font-weight:500}
-.hero h1 span{color:var(--lightgold);font-style:italic}
-.hero p{max-width:550px;color:#ded2c1;line-height:2;font-size:13px}
-.btn{display:inline-block;background:var(--gold);color:#17110a;padding:15px 25px;margin:22px 10px 0 0;border:1px solid var(--gold);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
-.btn-outline{background:transparent;color:var(--gold)}
-.section{max-width:1300px;margin:auto;padding:80px 25px}
-.section-title{text-align:center;margin-bottom:42px}
-.section-title h2{font-family:"Cormorant Garamond",serif;font-size:clamp(38px,5vw,60px);font-weight:500;margin:12px 0}
-.section-title p{color:var(--muted);font-size:12px;line-height:2;max-width:650px;margin:auto}
-.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.category{background:var(--dark);border:1px solid #4b3824;overflow:hidden}
-.category img{width:100%;height:300px;object-fit:cover}
-.category-info{padding:20px}
-.category h3,.product-info h3{font-family:"Cormorant Garamond",serif;font-size:25px;margin-bottom:8px}
-.category p{color:var(--muted);font-size:11px;line-height:1.8}
-.category a{display:inline-block;color:var(--gold);font-size:10px;letter-spacing:2px;margin-top:12px}
-.product-section{border-top:1px solid #392b1c}
-.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.product{background:#1b1712;border:1px solid #453521;overflow:hidden;transition:.3s}
-.product:hover{border-color:var(--gold);transform:translateY(-4px)}
-.product-photo{position:relative;cursor:pointer;overflow:hidden}
-.product-photo img{width:100%;height:290px;object-fit:cover;display:block}
-.view-label{position:absolute;bottom:10px;right:10px;background:#100e0bdc;color:var(--lightgold);padding:8px 10px;font-size:9px;letter-spacing:1px}
-.product-info{padding:16px}
-.product-info h3{font-size:23px}
-.price{font-size:19px;color:var(--lightgold);font-weight:600;margin:8px 0}
-.product-info p{font-size:10px;color:var(--muted);line-height:1.8}
-.product-info button{margin-top:13px;padding:13px;width:100%;background:var(--gold);border:1px solid var(--gold);color:#15100a;font-size:10px;font-weight:bold;letter-spacing:1px}
-.about{background:linear-gradient(130deg,#261b11,#100e0b);border-top:1px solid #4c3822;border-bottom:1px solid #4c3822}
-.about-inner{max-width:1250px;margin:auto;padding:80px 25px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px}
-.about img{width:100%;height:460px;object-fit:cover}
-.about h2{font-family:"Cormorant Garamond",serif;font-size:55px;line-height:1;margin:15px 0 20px}
-.about p{font-size:12px;color:var(--muted);line-height:2.1;margin-bottom:15px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
-.step{padding:25px;background:#1c1711;border:1px solid #574229}
-.step strong{font-family:Georgia;color:var(--gold);font-size:27px}
-.step h3{font-family:"Cormorant Garamond",serif;font-size:24px;margin:12px 0}
-.step p{font-size:11px;color:var(--muted);line-height:1.9}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.contact-box{padding:30px;background:#1c1711;border:1px solid #574229}
-.contact-box h2{font-family:"Cormorant Garamond",serif;font-size:36px;margin-bottom:18px}
-.contact-box p{font-size:12px;color:var(--muted);line-height:2}
-.socials{display:flex;gap:12px;margin-top:18px}
-.socials a{height:40px;width:40px;border:1px solid #695033;display:grid;place-items:center;border-radius:50%;color:var(--gold)}
-.socials svg{width:19px;height:19px;fill:currentColor}
-input,textarea,select{width:100%;padding:13px;margin:8px 0 13px;background:#0d0b09;border:1px solid #59452c;color:white;outline:none;font-family:inherit}
-label{color:var(--lightgold);font-size:10px;letter-spacing:1px;text-transform:uppercase}
-textarea{height:100px;resize:vertical}
-form button{background:var(--gold);border:1px solid var(--gold);padding:15px 22px;color:#100d08;font-weight:bold;letter-spacing:1px}
-footer{background:#080706;border-top:1px solid #59452c;padding:50px 25px 25px}
-.footer-inner{max-width:1250px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}
-footer h3{font-family:"Cormorant Garamond",serif;font-size:24px;margin-bottom:15px}
-footer p,footer a{display:block;color:var(--muted);font-size:11px;line-height:2.2}
-footer a:hover{color:var(--gold)}
-.copyright{max-width:1250px;margin:35px auto 0;border-top:1px solid #332719;padding-top:20px;color:#827461;font-size:9px;letter-spacing:2px;display:flex;justify-content:space-between;gap:12px}
-
-/* PRODUCT POPUP */
-.modal{display:none;position:fixed;inset:0;z-index:500;background:rgba(0,0,0,.94);overflow-y:auto;padding:25px}
-.modal.show{display:block}
-.modal-content{max-width:1050px;margin:25px auto;background:#19140f;border:1px solid var(--gold);padding:25px;position:relative}
-.close-modal{position:absolute;right:15px;top:10px;background:none;border:0;color:var(--gold);font-size:32px}
-.modal-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;margin-top:25px}
-.main-image-wrap{background:#0c0a08;overflow:auto;position:relative;min-height:400px;display:grid;place-items:center}
-#mainProductImage{width:100%;height:450px;object-fit:contain;transition:transform .25s;cursor:zoom-in}
-.thumbnails{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:10px}
-.thumbnails img{width:100%;height:90px;object-fit:cover;border:1px solid #59452c;cursor:pointer}
-.thumbnails img.active{border:2px solid var(--gold)}
-.zoom-controls{display:flex;gap:8px;margin-top:10px}
-.zoom-controls button{background:#302116;border:1px solid var(--gold);color:var(--gold);padding:9px 15px}
-.modal-details h2{font-family:"Cormorant Garamond",serif;font-size:38px;margin:10px 0}
-.modal-details .price{font-size:25px}
-.modal-details p{font-size:12px;color:var(--muted);line-height:2;margin:12px 0}
-.detail-list{font-size:11px;color:var(--lightgold);line-height:2.2;margin:15px 0}
-.order-form{border-top:1px solid #59452c;margin-top:20px;padding-top:18px}
-.order-form h3{font-family:"Cormorant Garamond",serif;font-size:26px;margin-bottom:10px}
-.order-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-.order-actions button{padding:14px 8px;border:1px solid var(--gold);font-size:10px;font-weight:bold;letter-spacing:1px}
-.wa-btn{background:var(--gold);color:#100e0b}
-.email-btn{background:transparent;color:var(--gold)}
-.small-note{font-size:10px!important;color:#9c8c77!important;margin-top:12px}
-
-@media(max-width:950px){
- .nav-links{display:none;position:absolute;top:80px;left:0;right:0;background:#100e0b;padding:25px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--gold)}
- .nav-links.show{display:flex}.menu-btn{display:block}
- .categories,.product-grid{grid-template-columns:repeat(2,1fr)}
- .footer-inner{grid-template-columns:1fr 1fr}
+body{
+ background:var(--black);color:var(--cream);
+ font-family:'DM Sans',sans-serif;
 }
-@media(max-width:650px){
- .hero{min-height:550px}.section{padding:55px 15px}
- .categories,.product-grid{grid-template-columns:1fr 1fr;gap:10px}
- .category img,.product-photo img{height:190px}
- .category-info,.product-info{padding:10px}
- .about-inner,.contact,.modal-grid{grid-template-columns:1fr}
- .about-inner{padding:55px 18px}.about img{height:280px}
- .about h2{font-size:42px}.steps{grid-template-columns:1fr 1fr}
- .footer-inner{grid-template-columns:1fr}.copyright{flex-direction:column}
- .modal{padding:8px}.modal-content{padding:15px;margin:10px auto}
- .main-image-wrap{min-height:280px}#mainProductImage{height:300px}
- .thumbnails img{height:65px}.modal-details h2{font-size:31px}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+img{display:block;width:100%}
+.container{width:min(1240px,92%);margin:auto}
+
+/* HEADER */
+header{
+ position:sticky;top:0;z-index:50;
+ background:rgba(17,16,14,.96);
+ border-bottom:1px solid var(--line);
+ backdrop-filter:blur(12px);
+}
+.nav{
+ min-height:82px;display:flex;align-items:center;
+ justify-content:space-between;gap:20px;
+}
+.logo{font-family:'Cormorant Garamond',serif;
+ color:var(--gold);font-size:25px;letter-spacing:3px;
+ font-weight:700}
+.logo small{display:block;text-align:center;
+ font:9px 'DM Sans';letter-spacing:5px;color:var(--cream)}
+.navlinks{display:flex;gap:25px;align-items:center}
+.navlinks a{font-size:12px;letter-spacing:1px}
+.navlinks a:hover{color:var(--gold)}
+.menu-btn{display:none;background:none;color:var(--gold);
+ border:1px solid var(--line);padding:9px 13px}
+
+/* HERO */
+.hero{
+ min-height:650px;display:flex;align-items:center;
+ background:
+ linear-gradient(90deg,rgba(10,9,8,.96),rgba(10,9,8,.72),rgba(10,9,8,.18)),
+ url('images/hero.jpg') center/cover no-repeat;
+}
+.hero-content{max-width:650px;padding:100px 0}
+.eyebrow{color:var(--gold);letter-spacing:5px;
+ font-size:11px;text-transform:uppercase;margin-bottom:22px}
+.hero h1{font:600 clamp(48px,7vw,88px)/.98 'Cormorant Garamond',serif}
+.hero h1 span{color:var(--gold);font-style:italic}
+.hero p{color:#c9c1b5;line-height:1.9;
+ max-width:470px;margin:25px 0 32px;font-size:14px}
+.btn{
+ display:inline-block;padding:15px 28px;
+ background:var(--gold);color:#17130e;
+ font-size:11px;font-weight:700;letter-spacing:2px;
+ text-transform:uppercase;border:1px solid var(--gold);
+ transition:.3s;
+}
+.btn:hover{background:transparent;color:var(--gold)}
+.btn-outline{background:transparent;color:var(--gold)}
+.btn-outline:hover{background:var(--gold);color:#17130e}
+
+/* BENEFITS */
+.benefits{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ border-bottom:1px solid var(--line);
+ border-top:1px solid var(--line);
+}
+.benefit{text-align:center;padding:27px 10px}
+.benefit strong{display:block;color:var(--gold);
+ font:20px 'Cormorant Garamond',serif;margin-bottom:5px}
+.benefit span{font-size:10px;letter-spacing:1px;color:var(--muted)}
+
+/* SECTIONS */
+section{scroll-margin-top:90px}
+.section{padding:90px 0}
+.section-head{text-align:center;margin-bottom:45px}
+.section-head .eyebrow{margin-bottom:12px}
+.section-head h2{font:500 clamp(35px,5vw,53px) 'Cormorant Garamond',serif}
+.section-head p{color:var(--muted);font-size:13px;margin-top:12px}
+.gold-line{height:1px;width:55px;background:var(--gold);margin:20px auto}
+
+/* CATEGORIES */
+.category-intro{
+ display:flex;justify-content:space-between;align-items:end;
+ margin-bottom:28px;gap:15px;
+}
+.category-intro h3{font:500 36px 'Cormorant Garamond',serif}
+.category-intro p{color:var(--muted);font-size:12px}
+
+/* PRODUCT GRID */
+.product-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+}
+.product-card{background:#191714;overflow:hidden;
+ border:1px solid rgba(255,255,255,.06);transition:.3s}
+.product-card:hover{border-color:var(--gold);transform:translateY(-5px)}
+.product-image{height:370px;position:relative;overflow:hidden;
+ background:#24211d;cursor:pointer}
+.product-image img{height:100%;object-fit:cover;transition:transform .7s}
+.product-card:hover .product-image img{transform:scale(1.05)}
+.view-tag{position:absolute;bottom:14px;left:14px;
+ background:rgba(0,0,0,.75);color:var(--gold);
+ padding:8px 12px;font-size:9px;letter-spacing:1px}
+.product-info{padding:19px}
+.product-info h4{font:500 23px 'Cormorant Garamond',serif}
+.product-info p{color:var(--muted);font-size:11px;
+ margin:7px 0 13px;line-height:1.7}
+.price-row{display:flex;align-items:center;
+ justify-content:space-between;gap:10px}
+.price{color:var(--gold);font-size:17px;font-weight:600}
+.details-btn{background:none;color:var(--cream);
+ border:1px solid var(--line);padding:10px 13px;
+ font-size:9px;letter-spacing:1px}
+.details-btn:hover{background:var(--gold);color:#111}
+
+/* STORY */
+.story{
+ background:linear-gradient(120deg,#211b14,#11100e);
+ border-top:1px solid var(--line);
+ border-bottom:1px solid var(--line);
+}
+.story-inner{display:grid;grid-template-columns:1fr 1fr;
+ align-items:center;gap:60px}
+.story-image{height:480px;overflow:hidden}
+.story-image img{height:100%;object-fit:cover}
+.story-text h2{font:500 49px 'Cormorant Garamond',serif;margin-bottom:22px}
+.story-text p{font-size:13px;line-height:2;color:var(--muted);margin-bottom:18px}
+
+/* CTA */
+.cta{text-align:center;padding:85px 15px;
+ background:linear-gradient(rgba(12,11,9,.85),rgba(12,11,9,.92)),
+ url('images/cta.jpg') center/cover}
+.cta h2{font:500 clamp(36px,5vw,55px) 'Cormorant Garamond',serif}
+.cta p{color:var(--muted);margin:17px 0 27px;font-size:13px}
+
+/* FOOTER */
+footer{background:#0b0a09;padding:65px 0 25px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;
+ gap:50px;padding-bottom:40px}
+.footer-brand p{color:var(--muted);font-size:12px;
+ line-height:1.9;margin-top:20px;max-width:300px}
+footer h4{font:22px 'Cormorant Garamond',serif;
+ color:var(--gold);margin-bottom:20px}
+.footer-links{display:flex;flex-direction:column;gap:14px}
+.footer-links a{font-size:12px;color:#c5beb4}
+.footer-links a:hover{color:var(--gold)}
+.socials{display:flex;flex-direction:column;gap:14px}
+.social-link{display:flex;align-items:center;gap:12px;
+ font-size:12px;color:#d3ccc1}
+.social-link:hover{color:var(--gold)}
+.social-icon{width:27px;height:27px;display:grid;
+ place-items:center;border:1px solid var(--line);
+ border-radius:50%;color:var(--gold);font-size:12px;font-weight:700}
+.copyright{border-top:1px solid var(--line);
+ padding-top:22px;text-align:center;
+ color:#777067;font-size:10px;letter-spacing:1px}
+
+/* MODAL GALLERY */
+.modal{
+ display:none;position:fixed;inset:0;z-index:100;
+ background:rgba(0,0,0,.97);overflow-y:auto;padding:25px;
+}
+.modal.active{display:flex;align-items:center;justify-content:center}
+.modal-content{
+ width:min(1100px,100%);display:grid;
+ grid-template-columns:1.1fr .9fr;gap:35px;
+ position:relative;margin:auto;padding:30px 0;
+}
+.close{
+ position:fixed;right:25px;top:20px;z-index:110;
+ color:white;background:#29251f;border:1px solid var(--gold);
+ width:43px;height:43px;font-size:25px;
+}
+.gallery-main{position:relative;background:#211e19;
+ height:550px;overflow:hidden;display:flex;
+ align-items:center;justify-content:center;
+ touch-action:pan-y;
+}
+.gallery-main img{
+ width:100%;height:100%;object-fit:contain;
+ transition:transform .25s;cursor:zoom-in;
+}
+.gallery-main img.zoomed{transform:scale(2);cursor:zoom-out}
+.gallery-arrow{
+ position:absolute;top:50%;transform:translateY(-50%);
+ background:rgba(0,0,0,.75);color:var(--gold);
+ border:1px solid var(--line);padding:13px;font-size:20px;
+}
+.gallery-arrow.prev{left:12px}
+.gallery-arrow.next{right:12px}
+.zoom-controls{display:flex;gap:8px;justify-content:center;margin-top:12px}
+.zoom-controls button,.thumb{
+ color:var(--gold);background:#211e19;
+ border:1px solid var(--line);padding:10px 14px;
+ font-size:11px;
+}
+.thumbnails{display:flex;gap:10px;margin-top:13px}
+.thumb{flex:1;padding:5px;opacity:.65}
+.thumb.active{opacity:1;border-color:var(--gold)}
+.thumb img{height:75px;object-fit:cover}
+.thumb span{display:block;padding:5px 0;font-size:9px}
+.modal-details{padding:40px 10px}
+.modal-details .eyebrow{margin-bottom:15px}
+.modal-details h2{font:500 42px 'Cormorant Garamond',serif}
+.modal-price{font-size:24px;color:var(--gold);margin:18px 0}
+.modal-details p{font-size:13px;line-height:1.9;color:var(--muted)}
+.specs{border-top:1px solid var(--line);
+ border-bottom:1px solid var(--line);margin:25px 0}
+.spec{display:flex;justify-content:space-between;
+ padding:13px 0;font-size:12px;border-bottom:1px solid #302b24}
+.spec:last-child{border:0}
+.spec span:last-child{color:var(--gold)}
+.order-buttons{display:flex;flex-direction:column;gap:12px;margin-top:25px}
+.order-buttons a{text-align:center}
+.toast{position:fixed;bottom:20px;left:50%;
+ transform:translateX(-50%);background:var(--gold);
+ color:#111;padding:12px 22px;z-index:150;
+ font-size:12px;display:none}
+
+/* MOBILE */
+@media(max-width:800px){
+ .navlinks{display:none;position:absolute;top:82px;left:0;
+ right:0;background:#11100e;padding:25px;
+ flex-direction:column;border-bottom:1px solid var(--line)}
+ .navlinks.open{display:flex}
+ .menu-btn{display:block}
+ .hero{min-height:550px}
+ .benefits{grid-template-columns:repeat(2,1fr)}
+ .product-grid{grid-template-columns:repeat(2,1fr);gap:13px}
+ .product-image{height:280px}
+ .story-inner{grid-template-columns:1fr;gap:30px}
+ .story-image{height:350px}
+ .footer-grid{grid-template-columns:1fr 1fr}
+ .footer-brand{grid-column:1/-1}
+ .modal-content{grid-template-columns:1fr;gap:12px}
+ .gallery-main{height:450px}
+ .modal-details{padding:20px 5px}
+}
+@media(max-width:480px){
+ .product-grid{grid-template-columns:1fr}
+ .product-image{height:390px}
+ .category-intro{align-items:start;flex-direction:column}
+ .footer-grid{grid-template-columns:1fr}
+ .footer-brand{grid-column:auto}
+ .hero-content{padding:80px 0}
+ .modal{padding:12px}
+ .gallery-main{height:380px}
+ .thumbnails{gap:5px}
+ .thumb img{height:60px}
 }
 </style>
 </head>
 
 <body>
-<div class="topbar">PREMIUM LEATHER GOODS • CRAFTED FOR DISTINCTION</div>
 
 <header>
-<nav class="nav">
- <a href="#home" class="logo">
-  <div class="logo-icon">P</div>
-  <div><h2>THE PRIOR LEATHER</h2><small>CRAFTED FOR DISTINCTION</small></div>
- </a>
- <button class="menu-btn" onclick="toggleMenu()">MENU ☰</button>
- <div class="nav-links" id="navLinks">
-  <a href="#home">Home</a>
-  <a href="#collections">Collections</a>
-  <a href="#men">Men's Jackets</a>
-  <a href="#women">Women's Jackets</a>
-  <a href="#bags">Ladies' Bags</a>
-  <a href="#wallets">Wallets</a>
-  <a href="#about">About</a>
-  <a href="#contact">Contact</a>
+ <div class="container nav">
+  <a href="#" class="logo">THE PRIOR LEATHER
+   <small>CRAFTED FOR DISTINCTION</small>
+  </a>
+  <nav class="navlinks" id="navlinks">
+   <a href="#home">HOME</a>
+   <a href="#men">MEN</a>
+   <a href="#women">WOMEN</a>
+   <a href="#bags">BAGS</a>
+   <a href="#wallets">WALLETS</a>
+   <a href="#about">OUR STORY</a>
+   <a href="#contact">CONTACT</a>
+  </nav>
+  <button class="menu-btn" onclick="toggleMenu()">☰ MENU</button>
  </div>
-</nav>
 </header>
 
+<main>
 <section class="hero" id="home">
- <div class="hero-content">
-  <div class="gold-text">THE ART OF PREMIUM LEATHER</div>
-  <h1>Wear Your Style.<br><span>Own Your Legacy.</span></h1>
-  <p>Discover THE PRIOR LEATHER. Premium leather jackets, elegant ladies' bags and timeless wallets — created for people who appreciate quality, character and distinction.</p>
-  <a href="#collections" class="btn">Explore Collection</a>
-  <a href="https://wa.me/923244088310" class="btn btn-outline" target="_blank">Contact Us</a>
+ <div class="container hero-content">
+  <div class="eyebrow">THE ART OF FINE LEATHER</div>
+  <h1>Wear Your<br><span>Distinction.</span></h1>
+  <p>
+   Discover timeless leather fashion, designed for those
+   who appreciate exceptional craftsmanship, refined style
+   and individuality.
+  </p>
+  <a href="#men" class="btn">EXPLORE COLLECTION</a>
+  <a href="#about" class="btn btn-outline" style="margin-left:10px">OUR STORY</a>
  </div>
 </section>
 
-<section class="section" id="collections">
- <div class="section-title">
-  <div class="gold-text">OUR COLLECTIONS</div>
-  <h2>Discover Your Signature Style</h2>
-  <p>Explore our leather collections. Select a product to view its gallery, price, details and ordering options.</p>
+<div class="benefits container">
+ <div class="benefit"><strong>Premium Leather</strong><span>QUALITY MATERIALS</span></div>
+ <div class="benefit"><strong>Made To Order</strong><span>YOUR SIZE & STYLE</span></div>
+ <div class="benefit"><strong>Worldwide Orders</strong><span>INTERNATIONAL CUSTOMERS</span></div>
+ <div class="benefit"><strong>Personal Service</strong><span>DIRECT CUSTOMER SUPPORT</span></div>
+</div>
+
+<section class="section container" id="men">
+ <div class="section-head">
+  <div class="eyebrow">THE GENTLEMAN'S COLLECTION</div>
+  <h2>Men's Leather Jackets</h2>
+  <div class="gold-line"></div>
+  <p>Confidence in every detail. Style that lasts.</p>
  </div>
- <div class="categories">
-  <div class="category"><img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=85" alt="Men's jacket"><div class="category-info"><h3>Men's Jackets</h3><p>Classic, biker and modern leather jacket styles.</p><a href="#men">EXPLORE COLLECTION →</a></div></div>
-  <div class="category"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=85" alt="Women's fashion"><div class="category-info"><h3>Women's Jackets</h3><p>Elegant silhouettes and confident everyday style.</p><a href="#women">EXPLORE COLLECTION →</a></div></div>
-  <div class="category"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=85" alt="Ladies bag"><div class="category-info"><h3>Ladies' Bags</h3><p>Beautiful bags designed for everyday elegance.</p><a href="#bags">EXPLORE COLLECTION →</a></div></div>
-  <div class="category"><img src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=85" alt="Wallet"><div class="category-info"><h3>Leather Wallets</h3><p>Practical essentials with timeless appeal.</p><a href="#wallets">EXPLORE COLLECTION →</a></div></div>
+ <div class="product-grid" id="men-grid"></div>
+</section>
+
+<section class="section container" id="women">
+ <div class="section-head">
+  <div class="eyebrow">THE WOMAN'S COLLECTION</div>
+  <h2>Women's Leather Jackets</h2>
+  <div class="gold-line"></div>
+  <p>Elegance, individuality and timeless design.</p>
  </div>
+ <div class="product-grid" id="women-grid"></div>
 </section>
 
-<section class="section product-section" id="men">
- <div class="section-title"><div class="gold-text">THE MEN'S COLLECTION</div><h2>Men's Leather Jackets</h2><p>Distinctive jacket styles for a confident look.</p></div>
- <div class="product-grid" id="menProducts"></div>
+<section class="section container" id="bags">
+ <div class="section-head">
+  <div class="eyebrow">EVERYDAY LUXURY</div>
+  <h2>Ladies Leather Bags</h2>
+  <div class="gold-line"></div>
+  <p>Beautifully designed for every occasion.</p>
+ </div>
+ <div class="product-grid" id="bags-grid"></div>
 </section>
 
-<section class="section product-section" id="women">
- <div class="section-title"><div class="gold-text">THE WOMEN'S COLLECTION</div><h2>Women's Leather Jackets</h2><p>Modern elegance, timeless silhouettes and personal style.</p></div>
- <div class="product-grid" id="womenProducts"></div>
+<section class="section container" id="wallets">
+ <div class="section-head">
+  <div class="eyebrow">THE FINER DETAILS</div>
+  <h2>Premium Leather Wallets</h2>
+  <div class="gold-line"></div>
+  <p>Compact design. Exceptional character.</p>
+ </div>
+ <div class="product-grid" id="wallets-grid"></div>
 </section>
 
-<section class="section product-section" id="bags">
- <div class="section-title"><div class="gold-text">THE BAG COLLECTION</div><h2>Ladies' Leather Bags</h2><p>Carry your essentials with confidence and elegance.</p></div>
- <div class="product-grid" id="bagProducts"></div>
-</section>
-
-<section class="section product-section" id="wallets">
- <div class="section-title"><div class="gold-text">THE ESSENTIALS COLLECTION</div><h2>Premium Leather Wallets</h2><p>Everyday essentials with a refined leather finish.</p></div>
- <div class="product-grid" id="walletProducts"></div>
-</section>
-
-<section class="about" id="about">
- <div class="about-inner">
-  <img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47?auto=format&fit=crop&w=1100&q=85" alt="Leather fashion">
-  <div>
-   <div class="gold-text">OUR BRAND • OUR PROMISE</div>
-   <h2>Crafted for Distinction.</h2>
-   <p>THE PRIOR LEATHER is a leather fashion brand focused on timeless design, considered details and a personal customer experience.</p>
-   <p>Our collections include men's leather jackets, women's leather jackets, ladies' bags and wallets. We believe every product should reflect style, care and attention to detail.</p>
-   <p>We work directly with customers to confirm product specifications, size, colour, price and order requirements.</p>
-   <a href="#contact" class="btn">Get In Touch</a>
+<section class="section story" id="about">
+ <div class="container story-inner">
+  <div class="story-image">
+   <img src="images/brand-story.jpg" alt="The Prior Leather craftsmanship"
+    onerror="this.style.display='none'">
+  </div>
+  <div class="story-text">
+   <div class="eyebrow">BEHIND THE BRAND</div>
+   <h2>Crafted For<br><span style="color:var(--gold)">Distinction.</span></h2>
+   <p>
+    THE PRIOR LEATHER represents timeless style, attention
+    to detail and a passion for leather craftsmanship.
+   </p>
+   <p>
+    From iconic leather jackets to elegant bags and wallets,
+    every design is created with individuality and quality
+    in mind.
+   </p>
+   <p>
+    We offer made-to-order options so your chosen design
+    can be prepared according to your size and preferences.
+   </p>
+   <a href="#contact" class="btn">GET IN TOUCH</a>
   </div>
  </div>
 </section>
 
-<section class="section">
- <div class="section-title"><div class="gold-text">A SIMPLE ORDERING PROCESS</div><h2>How To Place Your Order</h2><p>From your first enquiry to delivery, we guide you through every step.</p></div>
- <div class="steps">
-  <div class="step"><strong>01</strong><h3>Choose Product</h3><p>Explore our collection and select your favourite jacket, bag or wallet.</p></div>
-  <div class="step"><strong>02</strong><h3>Add Your Details</h3><p>Enter your name, contact, size, colour and delivery information.</p></div>
-  <div class="step"><strong>03</strong><h3>Confirm Order</h3><p>Send your order through WhatsApp or email. We confirm final details and payment.</p></div>
-  <div class="step"><strong>04</strong><h3>Production & Dispatch</h3><p>After confirmation, we prepare your order and arrange dispatch.</p></div>
- </div>
+<section class="cta">
+ <div class="eyebrow">YOUR STYLE. YOUR CHOICE.</div>
+ <h2>Find Your Signature Look.</h2>
+ <p>Explore our collection and make your next statement.</p>
+ <a href="#men" class="btn">SHOP THE COLLECTION</a>
 </section>
+</main>
 
-<section class="section product-section" id="contact">
- <div class="section-title"><div class="gold-text">CONTACT THE PRIOR LEATHER</div><h2>Let's Create Something Special</h2><p>Have a question or want to place an order? Send us a message.</p></div>
- <div class="contact">
-  <div class="contact-box">
-   <h2>Connect With Us</h2>
-   <p>For product enquiries, pricing, sizing, custom requirements and orders, contact our team.</p><br>
-   <p><b style="color:#e8d2a5">WhatsApp</b></p><p>+92 324 4088310</p><br>
-   <p><b style="color:#e8d2a5">Email</b></p><p>thepriorleather@gmail.com</p>
-   <div class="socials">
-    <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">IG</a>
-    <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">f</a>
-    <a href="https://www.tiktok.com/" target="_blank" aria-label="TikTok">♪</a>
-    <a href="https://wa.me/923244088310" target="_blank" aria-label="WhatsApp">WA</a>
-    <a href="mailto:thepriorleather@gmail.com" aria-label="Email">@</a>
+<footer id="contact">
+ <div class="container">
+  <div class="footer-grid">
+   <div class="footer-brand">
+    <a href="#" class="logo">THE PRIOR LEATHER
+     <small>CRAFTED FOR DISTINCTION</small>
+    </a>
+    <p>
+     Premium leather jackets, ladies bags and wallets.
+     Discover timeless designs made for distinction.
+    </p>
+   </div>
+
+   <div>
+    <h4>Quick Links</h4>
+    <div class="footer-links">
+     <a href="#home">Home</a>
+     <a href="#men">Men's Jackets</a>
+     <a href="#women">Women's Jackets</a>
+     <a href="#bags">Ladies Bags</a>
+     <a href="#wallets">Wallets</a>
+     <a href="#about">Our Story</a>
+    </div>
+   </div>
+
+   <div>
+    <h4>Connect With Us</h4>
+    <div class="socials">
+     <a class="social-link" href="https://www.instagram.com/thepriorleather/" target="_blank">
+      <span class="social-icon">◎</span> Instagram
+     </a>
+     <a class="social-link" href="https://www.facebook.com/thepriorleather/" target="_blank">
+      <span class="social-icon">f</span> Facebook
+     </a>
+     <a class="social-link" href="https://www.youtube.com/@thepriorleather" target="_blank">
+      <span class="social-icon">▶</span> YouTube
+     </a>
+     <a class="social-link" href="https://www.tiktok.com/@thepriorleather" target="_blank">
+      <span class="social-icon">♪</span> TikTok
+     </a>
+     <a class="social-link" id="whatsapp-footer" href="#" target="_blank">
+      <span class="social-icon">◉</span> WhatsApp
+     </a>
+     <a class="social-link" href="mailto:thepriorleather@gmail.com">
+      <span class="social-icon">✉</span> Email
+     </a>
+    </div>
    </div>
   </div>
-  <div class="contact-box">
-   <h2>Send An Enquiry</h2>
-   <form onsubmit="sendGeneralEnquiry(event)">
-    <label>Your Name</label><input id="contactName" required placeholder="Your full name">
-    <label>Your Email</label><input id="contactEmail" type="email" placeholder="Your email address">
-    <label>Product Category</label>
-    <select id="contactCategory">
-     <option>Men's Leather Jacket</option>
-     <option>Women's Leather Jacket</option>
-     <option>Ladies' Leather Bag</option>
-     <option>Leather Wallet</option>
-    </select>
-    <label>Your Message</label><textarea id="contactMessage" placeholder="Tell us your requirements"></textarea>
-    <button type="submit">SEND ENQUIRY</button>
-   </form>
+  <div class="copyright">
+   © <span id="year"></span> THE PRIOR LEATHER. ALL RIGHTS RESERVED.
+   <br><br>CRAFTED FOR DISTINCTION.
   </div>
  </div>
-</section>
-
-<footer>
- <div class="footer-inner">
-  <div>
-   <div class="logo"><div class="logo-icon">P</div><div><h2>THE PRIOR LEATHER</h2><small>CRAFTED FOR DISTINCTION</small></div></div>
-   <br><p>Premium leather fashion and everyday essentials. Timeless style, thoughtful details and personal service.</p>
-  </div>
-  <div><h3>Collections</h3><a href="#men">Men's Jackets</a><a href="#women">Women's Jackets</a><a href="#bags">Ladies' Bags</a><a href="#wallets">Wallets</a></div>
-  <div><h3>Information</h3><a href="#about">About Us</a><a href="#contact">Contact Us</a><a href="#contact">Order Enquiry</a></div>
-  <div><h3>Customer Care</h3><a href="https://wa.me/923244088310">WhatsApp Support</a><a href="#contact">Sizing Assistance</a><a href="#contact">Delivery Enquiries</a><a href="mailto:thepriorleather@gmail.com">Email Support</a></div>
- </div>
- <div class="copyright"><span>© 2026 THE PRIOR LEATHER. ALL RIGHTS RESERVED.</span><span>CRAFTED FOR DISTINCTION</span></div>
 </footer>
 
-<div class="modal" id="productModal" onclick="outsideClose(event)">
+<!-- PRODUCT GALLERY MODAL -->
+<div class="modal" id="product-modal" aria-hidden="true">
+ <button class="close" onclick="closeModal()" aria-label="Close">×</button>
  <div class="modal-content">
-  <button class="close-modal" onclick="closeProduct()">&times;</button>
-  <div class="gold-text">THE PRIOR LEATHER • PRODUCT DETAILS</div>
-  <div class="modal-grid">
-   <div>
-    <div class="main-image-wrap"><img id="mainProductImage" src="" alt="Product image"></div>
-    <div class="thumbnails" id="thumbnails"></div>
-    <div class="zoom-controls">
-     <button onclick="zoomImage(1.2)">ZOOM +</button>
-     <button onclick="zoomImage(.8)">ZOOM −</button>
-     <button onclick="resetZoom()">RESET</button>
-    </div>
+  <div>
+   <div class="gallery-main" id="gallery-main">
+    <img id="gallery-image" src="" alt="Product view">
+    <button class="gallery-arrow prev" onclick="changeImage(-1)">❮</button>
+    <button class="gallery-arrow next" onclick="changeImage(1)">❯</button>
    </div>
-   <div class="modal-details">
-    <div class="gold-text">PREMIUM COLLECTION</div>
-    <h2 id="modalName">Product Name</h2>
-    <div class="price" id="modalPrice">$0.00 USD</div>
-    <p id="modalDescription"></p>
-    <div class="detail-list">
-     <div>✓ Premium leather collection</div>
-     <div>✓ Quality-focused craftsmanship</div>
-     <div>✓ Size and colour confirmation</div>
-     <div>✓ International customer enquiries</div>
-     <div>✓ Made-to-order options subject to confirmation</div>
-    </div>
-    <div class="order-form">
-     <h3>Order This Product</h3>
-     <form id="orderForm" onsubmit="return false">
-      <label>Full Name *</label><input id="orderName" required placeholder="Your full name">
-      <label>WhatsApp / Phone Number *</label><input id="orderPhone" required placeholder="Country code + phone number">
-      <label>Country *</label><input id="orderCountry" required placeholder="Your country">
-      <label>Delivery Address *</label><textarea id="orderAddress" required placeholder="Full delivery address"></textarea>
-      <label>Size</label>
-      <select id="orderSize">
-       <option value="Not applicable">Not applicable</option>
-       <option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
-       <option>Custom size / Please advise</option>
-      </select>
-      <label>Colour</label><input id="orderColor" placeholder="Preferred colour">
-      <label>Quantity</label><input id="orderQty" type="number" min="1" value="1" required>
-      <label>Additional Requirements</label><textarea id="orderNotes" placeholder="Any special instructions"></textarea>
-      <div class="order-actions">
-       <button type="button" class="wa-btn" onclick="submitProductOrder('whatsapp')">ORDER VIA WHATSAPP</button>
-       <button type="button" class="email-btn" onclick="submitProductOrder('email')">ORDER VIA EMAIL</button>
-      </div>
-     </form>
-     <p class="small-note">Please review your order details before sending. Final price, shipping charges, production time and payment instructions will be confirmed by our team.</p>
-    </div>
+   <div class="zoom-controls">
+    <button onclick="zoomImage(1)">＋ ZOOM IN</button>
+    <button onclick="zoomImage(-1)">－ ZOOM OUT</button>
+    <button onclick="resetZoom()">RESET</button>
+   </div>
+   <div class="thumbnails" id="thumbnails"></div>
+  </div>
+  <div class="modal-details">
+   <div class="eyebrow">THE PRIOR LEATHER COLLECTION</div>
+   <h2 id="modal-name"></h2>
+   <div class="modal-price" id="modal-price"></div>
+   <p id="modal-description"></p>
+   <div class="specs">
+    <div class="spec"><span>Material</span><span id="modal-material"></span></div>
+    <div class="spec"><span>Collection</span><span id="modal-category"></span></div>
+    <div class="spec"><span>Production</span><span>Made To Order</span></div>
+    <div class="spec"><span>Customization</span><span>Available</span></div>
+   </div>
+   <p>
+    Want a different size or design? Contact us to discuss
+    your requirements before placing your order.
+   </p>
+   <div class="order-buttons">
+    <a href="#" class="btn" id="order-whatsapp" target="_blank">ORDER NOW ON WHATSAPP</a>
+    <a href="#" class="btn btn-outline" id="order-email">ORDER BY EMAIL</a>
    </div>
   </div>
  </div>
 </div>
+<div class="toast" id="toast">Image unavailable. Please check the image filename.</div>
 
 <script>
-function toggleMenu(){
- document.getElementById("navLinks").classList.toggle("show");
+// IMPORTANT: Replace this with your WhatsApp number.
+// International format, digits only. Example: 923001234567
+const WHATSAPP_NUMBER = "92XXXXXXXXXX";
+
+const products = [
+ {category:"men",name:"Diamond Quilted Biker Jacket",price:189,
+  material:"Genuine Cow Leather",description:"A refined diamond-quilted biker jacket with a modern silhouette, premium finishing and distinctive detailing.",
+  folder:"mens",file:"m1",},
+ {category:"men",name:"Vintage Brown Leather Jacket",price:175,
+  material:"Premium Leather",description:"A timeless vintage-inspired jacket with a rich brown finish and classic styling.",
+  folder:"mens",file:"m2"},
+ {category:"men",name:"Classic Black Biker Jacket",price:199,
+  material:"Genuine Cow Leather",description:"An iconic black biker jacket featuring a confident silhouette and carefully finished details.",
+  folder:"mens",file:"m3"},
+ {category:"men",name:"Navy Blue Suede Jacket",price:185,
+  material:"Premium Suede Leather",description:"A sophisticated navy suede design made for modern everyday styling.",
+  folder:"mens",file:"m4"},
+ {category:"men",name:"Whisky Brown Leather Jacket",price:195,
+  material:"Genuine Cow Leather",description:"Warm whisky tones and timeless leather character meet contemporary design.",
+  folder:"mens",file:"m5"},
+ {category:"men",name:"Minimalist Leather Jacket",price:169,
+  material:"Premium Leather",description:"A clean and versatile leather jacket with understated luxury.",
+  folder:"mens",file:"m6"},
+
+ {category:"women",name:"Women's Classic Biker Jacket",price:179,
+  material:"Genuine Leather",description:"A stylish biker jacket designed to combine confidence and elegance.",
+  folder:"womens",file:"w1"},
+ {category:"women",name:"Women's Black Leather Jacket",price:185,
+  material:"Premium Leather",description:"A versatile black leather essential with refined details.",
+  folder:"womens",file:"w2"},
+ {category:"women",name:"Women's Brown Leather Jacket",price:179,
+  material:"Genuine Leather",description:"A warm brown design for timeless everyday elegance.",
+  folder:"womens",file:"w3"},
+ {category:"women",name:"Women's Suede Jacket",price:189,
+  material:"Premium Suede",description:"Soft suede texture meets a beautifully balanced modern silhouette.",
+  folder:"womens",file:"w4"},
+ {category:"women",name:"Women's Cropped Jacket",price:169,
+  material:"Premium Leather",description:"A modern cropped silhouette designed to make a statement.",
+  folder:"womens",file:"w5"},
+ {category:"women",name:"Women's Quilted Jacket",price:199,
+  material:"Genuine Leather",description:"Elegant quilted detailing with a premium fashion finish.",
+  folder:"womens",file:"w6"},
+
+ {category:"bags",name:"Classic Ladies Handbag",price:145,
+  material:"Genuine Leather",description:"An elegant handbag with practical storage and timeless appeal.",
+  folder:"bags",file:"b1"},
+ {category:"bags",name:"Luxury Shoulder Bag",price:139,
+  material:"Premium Leather",description:"A refined shoulder bag for everyday sophistication.",
+  folder:"bags",file:"b2"},
+ {category:"bags",name:"Ladies Tote Bag",price:159,
+  material:"Genuine Leather",description:"A spacious tote with a clean silhouette and premium finish.",
+  folder:"bags",file:"b3"},
+ {category:"bags",name:"Mini Leather Bag",price:119,
+  material:"Premium Leather",description:"A compact design with a distinctive luxury look.",
+  folder:"bags",file:"b4"},
+ {category:"bags",name:"Quilted Leather Bag",price:169,
+  material:"Genuine Leather",description:"Elegant quilted detailing for a distinctive accessory.",
+  folder:"bags",file:"b5"},
+ {category:"bags",name:"Everyday Crossbody Bag",price:129,
+  material:"Premium Leather",description:"A practical crossbody design with timeless styling.",
+  folder:"bags",file:"b6"},
+
+ {category:"wallets",name:"Classic Men's Wallet",price:49,
+  material:"Genuine Leather",description:"A refined everyday wallet with a practical interior.",
+  folder:"wallets",file:"v1"},
+ {category:"wallets",name:"Minimalist Slim Wallet",price:39,
+  material:"Premium Leather",description:"A sleek, lightweight wallet designed for modern simplicity.",
+  folder:"wallets",file:"v2"},
+ {category:"wallets",name:"Bifold Leather Wallet",price:55,
+  material:"Genuine Leather",description:"Classic bifold styling with thoughtful organization.",
+  folder:"wallets",file:"v3"},
+ {category:"wallets",name:"Ladies Leather Wallet",price:59,
+  material:"Premium Leather",description:"A sophisticated wallet with elegant finishing.",
+  folder:"wallets",file:"v4"},
+ {category:"wallets",name:"Zip Around Wallet",price:65,
+  material:"Genuine Leather",description:"A practical zip-around design with a polished appearance.",
+  folder:"wallets",file:"v5"},
+ {category:"wallets",name:"Premium Card Holder",price:35,
+  material:"Premium Leather",description:"A compact card holder for a clean and simple everyday carry.",
+  folder:"wallets",file:"v6"}
+];
+
+// IMAGE FILE NAMING:
+// Example: images/products/mens/m1-front.jpg
+// Each product has front, back and detail images.
+
+function imagePath(product,view){
+ return `images/products/${product.folder}/${product.file}-${view}.jpg`;
 }
-document.querySelectorAll(".nav-links a").forEach(a=>{
- a.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("show"));
-});
 
-const photo=(id,w=900)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=90`;
+function renderProducts(){
+ const grids={men:"men-grid",women:"women-grid",
+ bags:"bags-grid",wallets:"wallets-grid"};
 
-const collections={
- menProducts:[
-  [
-   "Premium Red Crocodile Leather Biker Jacket",
-   "images/products/front.webp.jpeg",
-   354.66,
-   "Make a bold statement with this distinctive red crocodile-embossed leather biker jacket from THE PRIOR LEATHER. Featuring a striking textured finish, modern biker silhouette and carefully selected detailing, this jacket is designed for customers who appreciate standout style. Contact us to confirm leather specifications, size, colour availability and custom requirements.",
-   "custom",
-   [
-    "images/products/front.webp.jpeg",
-    "images/products/back.webp.jpeg",
-    "images/products/inside.webp.jpeg"
-   ]
-  ],
-  ["Urban Rider Jacket","photo-1520975958225-1c6b6f2f5b13",199,"A contemporary rider look for everyday style.","jacket"],
-  ["Vintage Moto Jacket","photo-1521223890158-f9f7c3d5d7c8",209,"Vintage-inspired design with distinctive character.","jacket"],
-  ["Modern Leather Jacket","photo-1523398002811-999ca8dec234",179,"Modern styling with a clean, versatile look.","jacket"],
-  ["Premium Cafe Racer","photo-1529139574466-a303027c1d8b",219,"A refined cafe racer-inspired design.","jacket"],
-  ["Signature Black Jacket","photo-1521335629791-ce4aec67dd47",229,"A signature black jacket for a confident wardrobe.","jacket"],
-  ["Minimal Leather Style","photo-1516257984-b1b4d707412e",185,"Minimal styling for effortless everyday wear.","jacket"],
-  ["Heritage Leather Jacket","photo-1521572163474-6864f9cf17ab",239,"A heritage-inspired look with timeless appeal.","jacket"]
- ],
- womenProducts:[
-  ["Women's Biker Jacket","photo-1539109136881-3be0616acf4b",179,"A confident biker-inspired silhouette.","woman"],
-  ["Classic Women's Jacket","photo-1483985988355-763728e1935b",189,"A classic wardrobe piece with elegant styling.","woman"],
-  ["Cropped Jacket Style","photo-1525507119028-ed4c629a60a3",169,"A modern cropped silhouette for versatile styling.","woman"],
-  ["Elegant Leather Look","photo-1548126032-079a0fb0099d",199,"Elegant styling designed for a distinctive look.","woman"],
-  ["Modern Street Jacket","photo-1539533018447-63fcce2678e3",185,"Contemporary street-inspired style.","woman"],
-  ["Statement Jacket","photo-1524504388940-b1c1722653e1",215,"A statement style for a standout wardrobe.","woman"],
-  ["Timeless Women's Style","photo-1529139574466-a303027c1d8b",195,"Timeless styling with a modern touch.","woman"],
-  ["Urban Fashion Jacket","photo-1529139574466-a303027c1d8b",205,"Urban-inspired styling for everyday wear.","woman"]
- ],
- bagProducts:[
-  ["Classic Leather Tote","photo-1548036328-c9fa89d128fa",149,"A versatile tote-inspired bag for everyday essentials.","bag"],
-  ["Everyday Shoulder Bag","photo-1584917865442-de89df76afd3",129,"An everyday shoulder bag with elegant styling.","bag"],
-  ["Elegant Crossbody Bag","photo-1590874103328-eac38a683ce7",119,"A practical crossbody-inspired design.","bag"],
-  ["Premium Handbag","photo-1560343090-f0409e92791a",169,"A refined handbag for day-to-evening styling.","bag"],
-  ["Minimal Leather Bag","photo-1591561954557-26941169b49e",139,"Minimal design with a timeless look.","bag"],
-  ["City Carry Bag","photo-1553062407-98eeb64c6a62",145,"A city-inspired carry option.","bag"],
-  ["Signature Tote Bag","photo-1598532163257-ae3c6b2524b6",159,"A signature tote-inspired design.","bag"],
-  ["Weekend Carry Bag","photo-1622560480654-d96214fdc887",175,"A practical carry option for weekends and travel.","bag"]
- ],
- walletProducts:[
-  ["Classic Fold Wallet","photo-1627123424574-724758594e93",49,"A classic fold wallet-inspired everyday essential.","wallet"],
-  ["Slim Card Wallet","photo-1622560480654-d96214fdc887",39,"A compact card wallet-inspired design.","wallet"],
-  ["Everyday Wallet","photo-1553062407-98eeb64c6a62",45,"An everyday wallet-inspired accessory.","wallet"],
-  ["Minimal Card Holder","photo-1591561954557-26941169b49e",35,"A minimal card holder-inspired style.","wallet"],
-  ["Classic Bifold Wallet","photo-1627123424574-724758594e93",55,"A timeless bifold-inspired wallet.","wallet"],
-  ["Travel Wallet","photo-1548036328-c9fa89d128fa",65,"A travel-inspired everyday accessory.","wallet"],
-  ["Signature Wallet","photo-1584917865442-de89df76afd3",59,"A signature wallet-inspired design.","wallet"],
-  ["Premium Card Case","photo-1560343090-f0409e92791a",42,"A refined card case-inspired essential.","wallet"]
- ]
-};
+ Object.keys(grids).forEach(category=>{
+  const grid=document.getElementById(grids[category]);
+  const list=products.filter(p=>p.category===category);
+
+  grid.innerHTML=list.map(p=>`
+   <article class="product-card">
+    <div class="product-image" onclick="openProduct('${p.file}')">
+     <img src="${imagePath(p,'front')}"
+      alt="${p.name}" loading="lazy"
+      onerror="this.style.opacity='.2'">
+     <span class="view-tag">VIEW COLLECTION DETAILS →</span>
+    </div>
+    <div class="product-info">
+     <h4>${p.name}</h4>
+     <p>${p.description}</p>
+     <div class="price-row">
+      <span class="price">$${p.price} USD</span>
+      <button class="details-btn"
+       onclick="openProduct('${p.file}')">VIEW DETAILS ↗</button>
+     </div>
+    </div>
+   </article>
+  `).join("");
+ });
+}
 
 let currentProduct=null;
-let currentZoom=1;
+let currentImage=0;
+let zoom=1;
+const views=["front","back","detail"];
+const viewLabels=["FRONT VIEW","BACK VIEW","DETAIL VIEW"];
 
-function getGallery(product){
- if(product[5]) return product[5];
- const extra={
-  jacket:["photo-1529139574466-a303027c1d8b","photo-1521335629791-ce4aec67dd47","photo-1523398002811-999ca8dec234"],
-  woman:["photo-1483985988355-763728e1935b","photo-1525507119028-ed4c629a60a3","photo-1539533018447-63fcce2678e3"],
-  bag:["photo-1584917865442-de89df76afd3","photo-1590874103328-eac38a683ce7","photo-1591561954557-26941169b49e"],
-  wallet:["photo-1627123424574-724758594e93","photo-1560343090-f0409e92791a","photo-1553062407-98eeb64c6a62"]
- };
- return [product[1],...(extra[product[4]]||[])];
-}
+function openProduct(file){
+ currentProduct=products.find(p=>p.file===file);
+ if(!currentProduct)return;
 
-function imageUrl(value,width=900){
- if(value.startsWith("images/")) return value;
- return photo(value,width);
-}
+ currentImage=0;
+ resetZoom();
 
-function renderProducts(containerId,products){
- const container=document.getElementById(containerId);
- container.innerHTML=products.map((p,i)=>`
-  <article class="product">
-   <div class="product-photo" onclick="openProduct('${containerId}',${i})">
-    <img src="${imageUrl(p[1],700)}" alt="${p[0]}" loading="lazy">
-    <span class="view-label">VIEW DETAILS + ZOOM</span>
-   </div>
-   <div class="product-info">
-    <h3>${p[0]}</h3>
-    <div class="price">$${p[2].toFixed(2)} USD</div>
-    <p>${p[3]}</p>
-    <button onclick="openProduct('${containerId}',${i})">VIEW PRODUCT & ORDER NOW</button>
-   </div>
-  </article>`).join("");
-}
+ document.getElementById("modal-name").textContent=currentProduct.name;
+ document.getElementById("modal-price").textContent="$"+currentProduct.price+" USD";
+ document.getElementById("modal-description").textContent=currentProduct.description;
+ document.getElementById("modal-material").textContent=currentProduct.material;
+ document.getElementById("modal-category").textContent=currentProduct.category.toUpperCase();
 
-renderProducts("menProducts",collections.menProducts);
-renderProducts("womenProducts",collections.womenProducts);
-renderProducts("bagProducts",collections.bagProducts);
-renderProducts("walletProducts",collections.walletProducts);
+ const message=encodeURIComponent(
+  `Hello THE PRIOR LEATHER!\nI am interested in:\n${currentProduct.name}\nPrice: $${currentProduct.price} USD\nPlease share ordering and size details.`
+ );
 
-function openProduct(category,index){
- currentProduct=collections[category][index];
- currentZoom=1;
- document.getElementById("modalName").textContent=currentProduct[0];
- document.getElementById("modalPrice").textContent="$"+currentProduct[2].toFixed(2)+" USD";
- document.getElementById("modalDescription").textContent=currentProduct[3];
- const gallery=getGallery(currentProduct);
- document.getElementById("mainProductImage").src=imageUrl(gallery[0],1200);
- document.getElementById("mainProductImage").style.transform="scale(1)";
- document.getElementById("thumbnails").innerHTML=gallery.map((img,i)=>`
-  <img src="${imageUrl(img,250)}" class="${i===0?'active':''}" alt="Product view ${i+1}" onclick="changeProductImage('${img}',this)">`).join("");
- document.getElementById("productModal").classList.add("show");
+ const wa=`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+ document.getElementById("order-whatsapp").href=wa;
+ document.getElementById("order-email").href=
+  `mailto:thepriorleather@gmail.com?subject=${encodeURIComponent("Order enquiry - "+currentProduct.name)}&body=${message}`;
+
+ updateGallery();
+ const modal=document.getElementById("product-modal");
+ modal.classList.add("active");
+ modal.setAttribute("aria-hidden","false");
  document.body.style.overflow="hidden";
 }
 
-function changeProductImage(img,element){
- document.getElementById("mainProductImage").src=imageUrl(img,1200);
- document.querySelectorAll(".thumbnails img").forEach(x=>x.classList.remove("active"));
- element.classList.add("active");
- resetZoom();
+function updateGallery(){
+ const image=document.getElementById("gallery-image");
+ image.src=imagePath(currentProduct,views[currentImage]);
+ image.alt=currentProduct.name+" "+viewLabels[currentImage];
+ image.classList.remove("zoomed");
+ zoom=1;
+
+ document.getElementById("thumbnails").innerHTML=views.map((view,i)=>`
+  <button class="thumb ${i===currentImage?'active':''}" onclick="selectImage(${i})">
+   <img src="${imagePath(currentProduct,view)}" alt="${viewLabels[i]}"
+    onerror="this.style.opacity='.15'">
+   <span>${viewLabels[i]}</span>
+  </button>
+ `).join("");
 }
 
-function zoomImage(factor){
- currentZoom=Math.max(.7,Math.min(2.5,currentZoom*factor));
- document.getElementById("mainProductImage").style.transform=`scale(${currentZoom})`;
+function selectImage(index){
+ currentImage=index;
+ updateGallery();
+}
+function changeImage(direction){
+ currentImage=(currentImage+direction+views.length)%views.length;
+ updateGallery();
+}
+function zoomImage(direction){
+ zoom=Math.max(1,Math.min(3,zoom+direction*.5));
+ const img=document.getElementById("gallery-image");
+ img.style.transform=`scale(${zoom})`;
+ img.classList.toggle("zoomed",zoom>1);
 }
 function resetZoom(){
- currentZoom=1;
- document.getElementById("mainProductImage").style.transform="scale(1)";
+ zoom=1;
+ const img=document.getElementById("gallery-image");
+ img.style.transform="scale(1)";
+ img.classList.remove("zoomed");
 }
-function closeProduct(){
- document.getElementById("productModal").classList.remove("show");
- document.body.style.overflow="";
-}
-function outsideClose(event){
- if(event.target.id==="productModal")closeProduct();
-}
-document.addEventListener("keydown",e=>{
- if(e.key==="Escape")closeProduct();
+document.getElementById("gallery-image").addEventListener("click",()=>{
+ zoomImage(zoom>1?-1:1);
 });
 
-function getOrderDetails(){
- if(!currentProduct){
-  alert("Please select a product first.");
-  return null;
- }
- const name=document.getElementById("orderName").value.trim();
- const phone=document.getElementById("orderPhone").value.trim();
- const country=document.getElementById("orderCountry").value.trim();
- const address=document.getElementById("orderAddress").value.trim();
- if(!name||!phone||!country||!address){
-  alert("Please complete your name, phone number, country and delivery address.");
-  return null;
- }
- const size=document.getElementById("orderSize").value;
- const color=document.getElementById("orderColor").value.trim()||"Not specified";
- const qty=Math.max(1,Number(document.getElementById("orderQty").value)||1);
- const notes=document.getElementById("orderNotes").value.trim()||"None";
- const total=(currentProduct[2]*qty).toFixed(2);
- return `THE PRIOR LEATHER - PRODUCT ORDER
-
-Product: ${currentProduct[0]}
-Unit Price: $${currentProduct[2].toFixed(2)} USD
-Quantity: ${qty}
-Product Subtotal: $${total} USD
-
-Customer Name: ${name}
-Phone / WhatsApp: ${phone}
-Country: ${country}
-Delivery Address: ${address}
-Size: ${size}
-Colour: ${color}
-Additional Requirements: ${notes}
-
-Please confirm availability, shipping charges, production time and payment instructions.
-
-Thank you.`;
+function closeModal(){
+ const modal=document.getElementById("product-modal");
+ modal.classList.remove("active");
+ modal.setAttribute("aria-hidden","true");
+ document.body.style.overflow="";
 }
-
-function submitProductOrder(method){
- const details=getOrderDetails();
- if(!details)return;
- if(method==="whatsapp"){
-  const url="https://wa.me/923244088310?text="+encodeURIComponent(details);
-  window.open(url,"_blank");
- }else{
-  const subject=encodeURIComponent("Product Order - "+currentProduct[0]);
-  const body=encodeURIComponent(details);
-  window.location.href=`mailto:thepriorleather@gmail.com?subject=${subject}&body=${body}`;
+document.getElementById("product-modal").addEventListener("click",e=>{
+ if(e.target.id==="product-modal")closeModal();
+});
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape")closeModal();
+ if(document.getElementById("product-modal").classList.contains("active")){
+  if(e.key==="ArrowRight")changeImage(1);
+  if(e.key==="ArrowLeft")changeImage(-1);
  }
-}
+});
 
-function sendGeneralEnquiry(event){
- event.preventDefault();
- const name=document.getElementById("contactName").value.trim();
- const email=document.getElementById("contactEmail").value.trim();
- const category=document.getElementById("contactCategory").value;
- const message=document.getElementById("contactMessage").value.trim();
- const text=`THE PRIOR LEATHER - GENERAL ENQUIRY
-
-Name: ${name}
-Email: ${email}
-Category: ${category}
-Message: ${message}`;
- window.open("https://wa.me/923244088310?text="+encodeURIComponent(text),"_blank");
+function toggleMenu(){
+ document.getElementById("navlinks").classList.toggle("open");
 }
+document.querySelectorAll(".navlinks a").forEach(a=>{
+ a.addEventListener("click",()=>{
+  document.getElementById("navlinks").classList.remove("open");
+ });
+});
+
+document.getElementById("year").textContent=new Date().getFullYear();
+
+// WhatsApp footer link
+document.getElementById("whatsapp-footer").href=
+ `https://wa.me/${WHATSAPP_NUMBER}`;
+
+renderProducts();
 </script>
 </body>
 </html>
