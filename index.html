@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#11100e">
-<meta name="description" content="THE PRIOR LEATHER - Premium men's and women's leather jackets, luxury leather bags and wallets. Crafted for distinction.">
+<meta name="description" content="THE PRIOR LEATHER - Premium leather jackets, bags and wallets.">
 <title>THE PRIOR LEATHER | Crafted For Distinction</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +24,7 @@ html{scroll-behavior:smooth}
 body{background:var(--black);color:var(--cream);font-family:'DM Sans',sans-serif}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer}
+input,select,textarea{font:inherit}
 img{display:block;width:100%}
 .container{width:min(1240px,92%);margin:auto}
 
@@ -210,12 +211,12 @@ footer h4{
  color:#777067;font-size:10px;letter-spacing:1px
 }
 
-/* MODAL GALLERY */
+/* PRODUCT MODAL */
 .modal{
  display:none;position:fixed;inset:0;z-index:100;
  background:rgba(0,0,0,.97);overflow-y:auto;padding:25px
 }
-.modal.active{display:flex;align-items:center;justify-content:center}
+.modal.active{display:flex;align-items:flex-start;justify-content:center}
 .modal-content{
  width:min(1100px,100%);display:grid;
  grid-template-columns:1.1fr .9fr;gap:35px;
@@ -256,7 +257,7 @@ footer h4{
 .thumb.active{opacity:1;border-color:var(--gold)}
 .thumb img{height:75px;object-fit:cover}
 .thumb span{display:block;padding:5px 0;font-size:9px}
-.modal-details{padding:40px 10px}
+.modal-details{padding:30px 10px}
 .modal-details .eyebrow{margin-bottom:15px}
 .modal-details h2{font:500 42px 'Cormorant Garamond',serif}
 .modal-price{font-size:24px;color:var(--gold);margin:18px 0}
@@ -267,12 +268,72 @@ footer h4{
 }
 .spec{
  display:flex;justify-content:space-between;
- padding:13px 0;font-size:12px;border-bottom:1px solid #302b24
+ gap:10px;padding:13px 0;font-size:12px;
+ border-bottom:1px solid #302b24
 }
 .spec:last-child{border:0}
-.spec span:last-child{color:var(--gold)}
-.order-buttons{display:flex;flex-direction:column;gap:12px;margin-top:25px}
-.order-buttons a{text-align:center}
+.spec span:last-child{color:var(--gold);text-align:right}
+
+/* ORDER FORM */
+.order-form{
+ background:#191714;border:1px solid var(--line);
+ padding:22px;margin-top:25px
+}
+.order-form h3{
+ font:27px 'Cormorant Garamond',serif;
+ color:var(--gold);margin-bottom:8px
+}
+.order-form .form-intro{
+ font-size:11px;color:var(--muted);
+ margin-bottom:20px;line-height:1.7
+}
+.form-grid{
+ display:grid;grid-template-columns:1fr 1fr;gap:14px
+}
+.form-field{display:flex;flex-direction:column;gap:7px}
+.form-field.full{grid-column:1/-1}
+.form-field label{
+ color:#d7cfc3;font-size:10px;
+ letter-spacing:1px;text-transform:uppercase
+}
+.form-field input,.form-field select,.form-field textarea{
+ width:100%;padding:12px;
+ background:#100f0d;color:var(--cream);
+ border:1px solid #494034;outline:none;
+ border-radius:0;font-size:12px
+}
+.form-field input:focus,.form-field select:focus,
+.form-field textarea:focus{border-color:var(--gold)}
+.form-field select option{background:#191714}
+.form-field textarea{min-height:90px;resize:vertical}
+.form-field input::placeholder,.form-field textarea::placeholder{
+ color:#777067
+}
+.required-note{
+ font-size:10px;color:var(--muted);
+ margin:15px 0
+}
+.order-total{
+ display:flex;justify-content:space-between;
+ align-items:center;gap:10px;
+ padding:15px 0;border-top:1px solid var(--line);
+ border-bottom:1px solid var(--line);margin-top:18px
+}
+.order-total span:first-child{font-size:12px;color:var(--muted)}
+.order-total strong{font-size:20px;color:var(--gold)}
+.order-buttons{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.order-buttons button{
+ width:100%;text-align:center;border:1px solid var(--gold);
+ padding:15px 12px;font-size:10px;
+ font-weight:700;letter-spacing:1px;text-transform:uppercase
+}
+.whatsapp-btn{background:var(--gold);color:#111}
+.email-btn{background:transparent;color:var(--gold)}
+.whatsapp-btn:hover{background:transparent;color:var(--gold)}
+.email-btn:hover{background:var(--gold);color:#111}
+.order-disclaimer{
+ color:#82796e;font-size:10px;line-height:1.7;margin-top:15px
+}
 .toast{
  position:fixed;bottom:20px;left:50%;
  transform:translateX(-50%);background:var(--gold);
@@ -311,6 +372,9 @@ footer h4{
  .gallery-main{height:380px}
  .thumbnails{gap:5px}
  .thumb img{height:60px}
+ .form-grid{grid-template-columns:1fr}
+ .form-field.full{grid-column:auto}
+ .order-form{padding:16px}
 }
 </style>
 </head>
@@ -322,6 +386,7 @@ footer h4{
   <a href="#" class="logo">THE PRIOR LEATHER
    <small>CRAFTED FOR DISTINCTION</small>
   </a>
+
   <nav class="navlinks" id="navlinks">
    <a href="#home">HOME</a>
    <a href="#men">MEN</a>
@@ -331,6 +396,7 @@ footer h4{
    <a href="#about">OUR STORY</a>
    <a href="#contact">CONTACT</a>
   </nav>
+
   <button class="menu-btn" onclick="toggleMenu()">☰ MENU</button>
  </div>
 </header>
@@ -437,6 +503,7 @@ footer h4{
 <footer id="contact">
  <div class="container">
   <div class="footer-grid">
+
    <div class="footer-brand">
     <a href="#" class="logo">THE PRIOR LEATHER
      <small>CRAFTED FOR DISTINCTION</small>
@@ -460,29 +527,40 @@ footer h4{
    </div>
 
    <div>
-    <h4>Connect With Us</h4>
+    <h4>Contact Information</h4>
     <div class="socials">
+
+     <a class="social-link" href="mailto:thepriorleather@gmail.com">
+      <span class="social-icon">✉</span>
+      thepriorleather@gmail.com
+     </a>
+
+     <a class="social-link" href="https://wa.me/923244088310" target="_blank">
+      <span class="social-icon">◉</span>
+      +92 324 4088310
+     </a>
+
      <a class="social-link" href="https://www.instagram.com/thepriorleather/" target="_blank">
       <span class="social-icon">◎</span> Instagram
      </a>
+
      <a class="social-link" href="https://www.facebook.com/thepriorleather/" target="_blank">
       <span class="social-icon">f</span> Facebook
      </a>
+
      <a class="social-link" href="https://www.youtube.com/@thepriorleather" target="_blank">
       <span class="social-icon">▶</span> YouTube
      </a>
+
      <a class="social-link" href="https://www.tiktok.com/@thepriorleather" target="_blank">
       <span class="social-icon">♪</span> TikTok
      </a>
-     <a class="social-link" id="whatsapp-footer" href="#" target="_blank">
-      <span class="social-icon">◉</span> WhatsApp
-     </a>
-     <a class="social-link" href="mailto:thepriorleather@gmail.com">
-      <span class="social-icon">✉</span> Email
-     </a>
+
     </div>
    </div>
+
   </div>
+
   <div class="copyright">
    © <span id="year"></span> THE PRIOR LEATHER. ALL RIGHTS RESERVED.
    <br><br>CRAFTED FOR DISTINCTION.
@@ -490,92 +568,282 @@ footer h4{
  </div>
 </footer>
 
-<!-- PRODUCT GALLERY MODAL -->
+<!-- PRODUCT MODAL -->
+
 <div class="modal" id="product-modal" aria-hidden="true">
+
  <button class="close" onclick="closeModal()" aria-label="Close">×</button>
+
  <div class="modal-content">
+
   <div>
+
    <div class="gallery-main" id="gallery-main">
     <img id="gallery-image" src="" alt="Product view">
+
     <button class="gallery-arrow prev" onclick="changeImage(-1)">❮</button>
     <button class="gallery-arrow next" onclick="changeImage(1)">❯</button>
    </div>
+
    <div class="zoom-controls">
     <button onclick="zoomImage(1)">＋ ZOOM IN</button>
     <button onclick="zoomImage(-1)">－ ZOOM OUT</button>
     <button onclick="resetZoom()">RESET</button>
    </div>
+
    <div class="thumbnails" id="thumbnails"></div>
+
   </div>
 
   <div class="modal-details">
+
    <div class="eyebrow">THE PRIOR LEATHER COLLECTION</div>
+
    <h2 id="modal-name"></h2>
+
    <div class="modal-price" id="modal-price"></div>
+
    <p id="modal-description"></p>
 
    <div class="specs">
-    <div class="spec"><span>Material</span><span id="modal-material"></span></div>
-    <div class="spec"><span>Collection</span><span id="modal-category"></span></div>
-    <div class="spec"><span>Production</span><span>Made To Order</span></div>
-    <div class="spec"><span>Shipping</span><span id="modal-shipping"></span></div>
-    <div class="spec"><span>Customization</span><span>Available</span></div>
+    <div class="spec">
+     <span>Material</span>
+     <span id="modal-material"></span>
+    </div>
+
+    <div class="spec">
+     <span>Collection</span>
+     <span id="modal-category"></span>
+    </div>
+
+    <div class="spec">
+     <span>Production</span>
+     <span>Made To Order</span>
+    </div>
+
+    <div class="spec">
+     <span>Shipping</span>
+     <span id="modal-shipping"></span>
+    </div>
+
+    <div class="spec">
+     <span>Customization</span>
+     <span>Available</span>
+    </div>
    </div>
 
    <p>
-    Want a different size or design? Contact us to discuss
-    your requirements before placing your order.
+    Complete the order form below. Your details will be
+    included in the WhatsApp or email order message.
    </p>
 
-   <div class="order-buttons">
-    <a href="#" class="btn" id="order-whatsapp" target="_blank">ORDER NOW ON WHATSAPP</a>
-    <a href="#" class="btn btn-outline" id="order-email">ORDER BY EMAIL</a>
-   </div>
+   <!-- CUSTOMER ORDER FORM -->
+
+   <form class="order-form" id="customer-order-form">
+
+    <h3>Customer Order Details</h3>
+
+    <p class="form-intro">
+     Please provide your details so we can contact you
+     and confirm your product, size and order requirements.
+    </p>
+
+    <div class="form-grid">
+
+     <div class="form-field">
+      <label for="customer-name">Full Name *</label>
+      <input
+       id="customer-name"
+       name="customerName"
+       type="text"
+       placeholder="Enter your full name"
+       required>
+     </div>
+
+     <div class="form-field">
+      <label for="customer-country">Country *</label>
+      <input
+       id="customer-country"
+       name="country"
+       type="text"
+       placeholder="Your country"
+       required>
+     </div>
+
+     <div class="form-field">
+      <label for="customer-email">Email Address *</label>
+      <input
+       id="customer-email"
+       name="email"
+       type="email"
+       placeholder="your@email.com"
+       required>
+     </div>
+
+     <div class="form-field">
+      <label for="customer-phone">WhatsApp Number *</label>
+      <input
+       id="customer-phone"
+       name="phone"
+       type="tel"
+       placeholder="+1 234 567 8900"
+       required>
+     </div>
+
+     <div class="form-field">
+      <label for="customer-size">Product Size</label>
+      <select id="customer-size" name="size">
+       <option value="">Select Size</option>
+       <option value="XS">XS</option>
+       <option value="S">S</option>
+       <option value="M">M</option>
+       <option value="L">L</option>
+       <option value="XL">XL</option>
+       <option value="XXL">XXL</option>
+       <option value="XXXL">XXXL</option>
+       <option value="Custom Size">Custom Size</option>
+       <option value="Not Applicable">Not Applicable</option>
+      </select>
+     </div>
+
+     <div class="form-field">
+      <label for="customer-quantity">Quantity *</label>
+      <select id="customer-quantity" name="quantity" required>
+       <option value="1">1</option>
+       <option value="2">2</option>
+       <option value="3">3</option>
+       <option value="4">4</option>
+       <option value="5">5</option>
+       <option value="6">6</option>
+       <option value="10">10</option>
+      </select>
+     </div>
+
+     <div class="form-field full">
+      <label for="customer-measurements">Custom Measurements</label>
+      <textarea
+       id="customer-measurements"
+       name="measurements"
+       placeholder="For example: Chest, shoulder, sleeve length, waist, jacket length..."></textarea>
+     </div>
+
+     <div class="form-field full">
+      <label for="customer-notes">Additional Instructions</label>
+      <textarea
+       id="customer-notes"
+       name="notes"
+       placeholder="Tell us about your preferred colour, design, delivery requirements or any other details..."></textarea>
+     </div>
+
+    </div>
+
+    <div class="required-note">
+     * Required fields. Please check your information before sending.
+    </div>
+
+    <div class="order-total">
+     <span>Product Order Total</span>
+     <strong id="order-total-price">$342 USD</strong>
+    </div>
+
+    <div class="order-buttons">
+
+     <button type="button" class="whatsapp-btn" onclick="sendWhatsAppOrder()">
+      SEND ORDER ON WHATSAPP
+     </button>
+
+     <button type="button" class="email-btn" onclick="sendEmailOrder()">
+      SEND ORDER BY EMAIL
+     </button>
+
+    </div>
+
+    <p class="order-disclaimer">
+     Your order request will be sent directly to THE PRIOR LEATHER.
+     Our team will contact you to confirm your order, measurements,
+     payment instructions and delivery arrangements.
+    </p>
+
+   </form>
+
   </div>
  </div>
 </div>
 
-<div class="toast" id="toast">Image unavailable. Please check the image filename.</div>
+<div class="toast" id="toast"></div>
 
 <script>
 
-// IMPORTANT: Replace this with your real WhatsApp number.
-// International format, digits only. Example: 923001234567
-const WHATSAPP_NUMBER = "92XXXXXXXXXX";
+/* CONTACT INFORMATION */
+
+const WHATSAPP_NUMBER = "923244088310";
+const BUSINESS_EMAIL = "thepriorleather@gmail.com";
+
+/* PRODUCTS */
 
 const products = [
 
  /* MEN'S JACKETS */
 
- {category:"men",name:"Diamond Quilted Biker Jacket",price:189,
+ {
+  category:"men",
+  name:"Diamond Quilted Biker Jacket",
+  price:189,
   material:"Genuine Cow Leather",
   description:"A refined diamond-quilted biker jacket with a modern silhouette, premium finishing and distinctive detailing.",
-  folder:"mens",file:"m1"},
+  folder:"mens",
+  file:"m1"
+ },
 
- {category:"men",name:"Vintage Brown Leather Jacket",price:175,
+ {
+  category:"men",
+  name:"Vintage Brown Leather Jacket",
+  price:175,
   material:"Premium Leather",
   description:"A timeless vintage-inspired jacket with a rich brown finish and classic styling.",
-  folder:"mens",file:"m2"},
+  folder:"mens",
+  file:"m2"
+ },
 
- {category:"men",name:"Classic Black Biker Jacket",price:199,
+ {
+  category:"men",
+  name:"Classic Black Biker Jacket",
+  price:199,
   material:"Genuine Cow Leather",
   description:"An iconic black biker jacket featuring a confident silhouette and carefully finished details.",
-  folder:"mens",file:"m3"},
+  folder:"mens",
+  file:"m3"
+ },
 
- {category:"men",name:"Navy Blue Suede Jacket",price:185,
+ {
+  category:"men",
+  name:"Navy Blue Suede Jacket",
+  price:185,
   material:"Premium Suede Leather",
   description:"A sophisticated navy suede design made for modern everyday styling.",
-  folder:"mens",file:"m4"},
+  folder:"mens",
+  file:"m4"
+ },
 
- {category:"men",name:"Whisky Brown Leather Jacket",price:195,
+ {
+  category:"men",
+  name:"Whisky Brown Leather Jacket",
+  price:195,
   material:"Genuine Cow Leather",
   description:"Warm whisky tones and timeless leather character meet contemporary design.",
-  folder:"mens",file:"m5"},
+  folder:"mens",
+  file:"m5"
+ },
 
- {category:"men",name:"Minimalist Leather Jacket",price:169,
+ {
+  category:"men",
+  name:"Minimalist Leather Jacket",
+  price:169,
   material:"Premium Leather",
   description:"A clean and versatile leather jacket with understated luxury.",
-  folder:"mens",file:"m6"},
+  folder:"mens",
+  file:"m6"
+ },
 
  /* WOMEN'S JACKETS */
 
@@ -588,6 +856,7 @@ const products = [
   folder:"womens",
   file:"w1",
   shippingIncluded:true,
+
   galleryFiles:{
    front:"image/products/woman%20leather%20jackets/first%20image/front.jpg.jpeg",
    back:"image/products/woman%20leather%20jackets/first%20image/back.jpg.jpeg",
@@ -596,103 +865,190 @@ const products = [
   }
  },
 
- {category:"women",name:"Women's Black Leather Jacket",price:185,
+ {
+  category:"women",
+  name:"Women's Black Leather Jacket",
+  price:185,
   material:"Premium Leather",
   description:"A versatile black leather essential with refined details.",
-  folder:"womens",file:"w2"},
+  folder:"womens",
+  file:"w2"
+ },
 
- {category:"women",name:"Women's Brown Leather Jacket",price:179,
+ {
+  category:"women",
+  name:"Women's Brown Leather Jacket",
+  price:179,
   material:"Genuine Leather",
   description:"A warm brown design for timeless everyday elegance.",
-  folder:"womens",file:"w3"},
+  folder:"womens",
+  file:"w3"
+ },
 
- {category:"women",name:"Women's Suede Jacket",price:189,
+ {
+  category:"women",
+  name:"Women's Suede Jacket",
+  price:189,
   material:"Premium Suede",
   description:"Soft suede texture meets a beautifully balanced modern silhouette.",
-  folder:"womens",file:"w4"},
+  folder:"womens",
+  file:"w4"
+ },
 
- {category:"women",name:"Women's Cropped Jacket",price:169,
+ {
+  category:"women",
+  name:"Women's Cropped Jacket",
+  price:169,
   material:"Premium Leather",
   description:"A modern cropped silhouette designed to make a statement.",
-  folder:"womens",file:"w5"},
+  folder:"womens",
+  file:"w5"
+ },
 
- {category:"women",name:"Women's Quilted Jacket",price:199,
+ {
+  category:"women",
+  name:"Women's Quilted Jacket",
+  price:199,
   material:"Genuine Leather",
   description:"Elegant quilted detailing with a premium fashion finish.",
-  folder:"womens",file:"w6"},
+  folder:"womens",
+  file:"w6"
+ },
 
  /* LADIES' BAGS */
 
- {category:"bags",name:"Classic Ladies Handbag",price:145,
+ {
+  category:"bags",
+  name:"Classic Ladies Handbag",
+  price:145,
   material:"Genuine Leather",
   description:"An elegant handbag with practical storage and timeless appeal.",
-  folder:"bags",file:"b1"},
+  folder:"bags",
+  file:"b1"
+ },
 
- {category:"bags",name:"Luxury Shoulder Bag",price:139,
+ {
+  category:"bags",
+  name:"Luxury Shoulder Bag",
+  price:139,
   material:"Premium Leather",
   description:"A refined shoulder bag for everyday sophistication.",
-  folder:"bags",file:"b2"},
+  folder:"bags",
+  file:"b2"
+ },
 
- {category:"bags",name:"Ladies Tote Bag",price:159,
+ {
+  category:"bags",
+  name:"Ladies Tote Bag",
+  price:159,
   material:"Genuine Leather",
   description:"A spacious tote with a clean silhouette and premium finish.",
-  folder:"bags",file:"b3"},
+  folder:"bags",
+  file:"b3"
+ },
 
- {category:"bags",name:"Mini Leather Bag",price:119,
+ {
+  category:"bags",
+  name:"Mini Leather Bag",
+  price:119,
   material:"Premium Leather",
   description:"A compact design with a distinctive luxury look.",
-  folder:"bags",file:"b4"},
+  folder:"bags",
+  file:"b4"
+ },
 
- {category:"bags",name:"Quilted Leather Bag",price:169,
+ {
+  category:"bags",
+  name:"Quilted Leather Bag",
+  price:169,
   material:"Genuine Leather",
   description:"Elegant quilted detailing for a distinctive accessory.",
-  folder:"bags",file:"b5"},
+  folder:"bags",
+  file:"b5"
+ },
 
- {category:"bags",name:"Everyday Crossbody Bag",price:129,
+ {
+  category:"bags",
+  name:"Everyday Crossbody Bag",
+  price:129,
   material:"Premium Leather",
   description:"A practical crossbody design with timeless styling.",
-  folder:"bags",file:"b6"},
+  folder:"bags",
+  file:"b6"
+ },
 
  /* WALLETS */
 
- {category:"wallets",name:"Classic Men's Wallet",price:49,
+ {
+  category:"wallets",
+  name:"Classic Men's Wallet",
+  price:49,
   material:"Genuine Leather",
   description:"A refined everyday wallet with a practical interior.",
-  folder:"wallets",file:"v1"},
+  folder:"wallets",
+  file:"v1"
+ },
 
- {category:"wallets",name:"Minimalist Slim Wallet",price:39,
+ {
+  category:"wallets",
+  name:"Minimalist Slim Wallet",
+  price:39,
   material:"Premium Leather",
   description:"A sleek, lightweight wallet designed for modern simplicity.",
-  folder:"wallets",file:"v2"},
+  folder:"wallets",
+  file:"v2"
+ },
 
- {category:"wallets",name:"Bifold Leather Wallet",price:55,
+ {
+  category:"wallets",
+  name:"Bifold Leather Wallet",
+  price:55,
   material:"Genuine Leather",
   description:"Classic bifold styling with thoughtful organization.",
-  folder:"wallets",file:"v3"},
+  folder:"wallets",
+  file:"v3"
+ },
 
- {category:"wallets",name:"Ladies Leather Wallet",price:59,
+ {
+  category:"wallets",
+  name:"Ladies Leather Wallet",
+  price:59,
   material:"Premium Leather",
   description:"A sophisticated wallet with elegant finishing.",
-  folder:"wallets",file:"v4"},
+  folder:"wallets",
+  file:"v4"
+ },
 
- {category:"wallets",name:"Zip Around Wallet",price:65,
+ {
+  category:"wallets",
+  name:"Zip Around Wallet",
+  price:65,
   material:"Genuine Leather",
   description:"A practical zip-around design with a polished appearance.",
-  folder:"wallets",file:"v5"},
+  folder:"wallets",
+  file:"v5"
+ },
 
- {category:"wallets",name:"Premium Card Holder",price:35,
+ {
+  category:"wallets",
+  name:"Premium Card Holder",
+  price:35,
   material:"Premium Leather",
   description:"A compact card holder for a clean and simple everyday carry.",
-  folder:"wallets",file:"v6"}
+  folder:"wallets",
+  file:"v6"
+ }
 
 ];
 
 /* IMAGE PATH SYSTEM */
 
 function imagePath(product,view){
+
  if(product.galleryFiles && product.galleryFiles[view]){
   return product.galleryFiles[view];
  }
+
  return `images/products/${product.folder}/${product.file}-${view}.jpg`;
 }
 
@@ -710,6 +1066,7 @@ function renderProducts(){
  Object.keys(grids).forEach(category=>{
 
   const grid=document.getElementById(grids[category]);
+
   const list=products.filter(p=>p.category===category);
 
   grid.innerHTML=list.map(p=>`
@@ -718,8 +1075,10 @@ function renderProducts(){
 
     <div class="product-image" onclick="openProduct('${p.file}')">
 
-     <img src="${imagePath(p,'front')}"
-      alt="${p.name}" loading="lazy"
+     <img
+      src="${imagePath(p,'front')}"
+      alt="${p.name}"
+      loading="lazy"
       onerror="this.style.opacity='.2'">
 
      <span class="view-tag">VIEW COLLECTION DETAILS →</span>
@@ -729,18 +1088,23 @@ function renderProducts(){
     <div class="product-info">
 
      <h4>${p.name}</h4>
+
      <p>${p.description}</p>
 
      <div class="price-row">
+
       <span class="price">$${p.price} USD</span>
 
-      <button class="details-btn"
+      <button
+       class="details-btn"
        onclick="openProduct('${p.file}')">
        VIEW DETAILS ↗
       </button>
+
      </div>
 
     </div>
+
    </article>
 
   `).join("");
@@ -749,7 +1113,7 @@ function renderProducts(){
 
 }
 
-/* PRODUCT GALLERY */
+/* GALLERY VARIABLES */
 
 let currentProduct=null;
 let currentImage=0;
@@ -757,100 +1121,139 @@ let zoom=1;
 let views=[];
 let viewLabels=[];
 
+/* OPEN PRODUCT */
+
 function openProduct(file){
 
  currentProduct=products.find(p=>p.file===file);
+
  if(!currentProduct)return;
 
- // Each product can have its own gallery image count.
  if(currentProduct.galleryFiles){
+
   views=Object.keys(currentProduct.galleryFiles);
+
   viewLabels=views.map(view=>({
+
    front:"FRONT VIEW",
    back:"BACK VIEW",
    detail:"BRAND LABEL DETAIL",
    other:"ADDITIONAL VIEW"
+
   }[view] || view.toUpperCase()));
+
  }else{
+
   views=["front","back","detail"];
-  viewLabels=["FRONT VIEW","BACK VIEW","DETAIL VIEW"];
+
+  viewLabels=[
+   "FRONT VIEW",
+   "BACK VIEW",
+   "DETAIL VIEW"
+  ];
+
  }
 
  currentImage=0;
+
  resetZoom();
 
- document.getElementById("modal-name").textContent=currentProduct.name;
+ document.getElementById("modal-name").textContent=
+  currentProduct.name;
 
  document.getElementById("modal-price").textContent=
   "$"+currentProduct.price+" USD"+
-  (currentProduct.shippingIncluded ? " — SHIPPING INCLUDED" : "");
+  (currentProduct.shippingIncluded
+   ? " — SHIPPING INCLUDED"
+   : "");
 
- document.getElementById("modal-description").textContent=currentProduct.description;
- document.getElementById("modal-material").textContent=currentProduct.material;
- document.getElementById("modal-category").textContent=currentProduct.category.toUpperCase();
+ document.getElementById("modal-description").textContent=
+  currentProduct.description;
+
+ document.getElementById("modal-material").textContent=
+  currentProduct.material;
+
+ document.getElementById("modal-category").textContent=
+  currentProduct.category.toUpperCase();
 
  document.getElementById("modal-shipping").textContent=
-  currentProduct.shippingIncluded ? "Included Worldwide" : "Contact for Quote";
+  currentProduct.shippingIncluded
+   ? "Included Worldwide"
+   : "Contact for Quote";
 
- const shippingText=currentProduct.shippingIncluded
-  ? "\nWorldwide shipping included."
-  : "";
+ document.getElementById("order-total-price").textContent=
+  "$"+currentProduct.price+" USD";
 
- const message=encodeURIComponent(
-  `Hello THE PRIOR LEATHER!\nI am interested in:\n${currentProduct.name}\nPrice: $${currentProduct.price} USD${shippingText}\nPlease share ordering and size details.`
- );
+ // Reset customer form whenever a new product opens.
 
- const wa=`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
-
- document.getElementById("order-whatsapp").href=wa;
-
- document.getElementById("order-email").href=
-  `mailto:thepriorleather@gmail.com?subject=${encodeURIComponent("Order enquiry - "+currentProduct.name)}&body=${message}`;
+ document.getElementById("customer-order-form").reset();
 
  updateGallery();
 
  const modal=document.getElementById("product-modal");
+
  modal.classList.add("active");
  modal.setAttribute("aria-hidden","false");
+
  document.body.style.overflow="hidden";
+
 }
+
+/* UPDATE GALLERY */
 
 function updateGallery(){
 
  const image=document.getElementById("gallery-image");
 
  image.src=imagePath(currentProduct,views[currentImage]);
+
  image.alt=currentProduct.name+" "+viewLabels[currentImage];
 
  image.classList.remove("zoomed");
+
  image.style.transform="scale(1)";
+
  zoom=1;
 
- document.getElementById("thumbnails").innerHTML=views.map((view,i)=>`
+ document.getElementById("thumbnails").innerHTML=
+  views.map((view,i)=>`
 
-  <button class="thumb ${i===currentImage?'active':''}"
-   onclick="selectImage(${i})">
+   <button
+    class="thumb ${i===currentImage?'active':''}"
+    onclick="selectImage(${i})">
 
-   <img src="${imagePath(currentProduct,view)}"
-    alt="${viewLabels[i]}"
-    onerror="this.style.opacity='.15'">
+    <img
+     src="${imagePath(currentProduct,view)}"
+     alt="${viewLabels[i]}"
+     onerror="this.style.opacity='.15'">
 
-   <span>${viewLabels[i]}</span>
+    <span>${viewLabels[i]}</span>
 
-  </button>
+   </button>
 
- `).join("");
+  `).join("");
 
 }
+
+/* SELECT IMAGE */
 
 function selectImage(index){
+
  currentImage=index;
+
  updateGallery();
+
 }
 
+/* NEXT / PREVIOUS */
+
 function changeImage(direction){
- currentImage=(currentImage+direction+views.length)%views.length;
+
+ currentImage=
+  (currentImage+direction+views.length)%views.length;
+
  updateGallery();
+
 }
 
 /* ZOOM */
@@ -860,8 +1263,11 @@ function zoomImage(direction){
  zoom=Math.max(1,Math.min(3,zoom+direction*.5));
 
  const img=document.getElementById("gallery-image");
+
  img.style.transform=`scale(${zoom})`;
+
  img.classList.toggle("zoomed",zoom>1);
+
 }
 
 function resetZoom(){
@@ -869,12 +1275,17 @@ function resetZoom(){
  zoom=1;
 
  const img=document.getElementById("gallery-image");
+
  img.style.transform="scale(1)";
+
  img.classList.remove("zoomed");
+
 }
 
 document.getElementById("gallery-image").addEventListener("click",()=>{
+
  zoomImage(zoom>1?-1:1);
+
 });
 
 /* CLOSE MODAL */
@@ -884,45 +1295,204 @@ function closeModal(){
  const modal=document.getElementById("product-modal");
 
  modal.classList.remove("active");
+
  modal.setAttribute("aria-hidden","true");
+
  document.body.style.overflow="";
+
 }
 
 document.getElementById("product-modal").addEventListener("click",e=>{
+
  if(e.target.id==="product-modal")closeModal();
+
 });
 
-/* KEYBOARD IMAGE NAVIGATION */
+/* KEYBOARD GALLERY */
 
 document.addEventListener("keydown",e=>{
 
  if(e.key==="Escape")closeModal();
 
  if(document.getElementById("product-modal").classList.contains("active")){
+
   if(e.key==="ArrowRight")changeImage(1);
+
   if(e.key==="ArrowLeft")changeImage(-1);
+
  }
 
 });
 
+/* CUSTOMER ORDER DETAILS */
+
+function getCustomerOrder(){
+
+ if(!currentProduct){
+
+  alert("Please select a product first.");
+
+  return null;
+
+ }
+
+ const form=document.getElementById("customer-order-form");
+
+ if(!form.reportValidity()){
+
+  return null;
+
+ }
+
+ const name=document.getElementById("customer-name").value.trim();
+
+ const country=document.getElementById("customer-country").value.trim();
+
+ const email=document.getElementById("customer-email").value.trim();
+
+ const phone=document.getElementById("customer-phone").value.trim();
+
+ const size=document.getElementById("customer-size").value || "Not selected";
+
+ const quantity=document.getElementById("customer-quantity").value;
+
+ const measurements=
+  document.getElementById("customer-measurements").value.trim()
+  || "Not provided";
+
+ const notes=
+  document.getElementById("customer-notes").value.trim()
+  || "No additional instructions";
+
+ const price=currentProduct.price;
+
+ const total=price*Number(quantity);
+
+ const shipping=currentProduct.shippingIncluded
+  ? "Worldwide shipping included"
+  : "Shipping fee to be confirmed";
+
+ return {
+
+  name,
+  country,
+  email,
+  phone,
+  size,
+  quantity,
+  measurements,
+  notes,
+  product:currentProduct.name,
+  price,
+  total,
+  shipping
+
+ };
+
+}
+
+/* CREATE ORDER MESSAGE */
+
+function createOrderMessage(order){
+
+ return `NEW ORDER REQUEST - THE PRIOR LEATHER
+
+CUSTOMER INFORMATION
+
+Full Name: ${order.name}
+Country: ${order.country}
+Email: ${order.email}
+WhatsApp Number: ${order.phone}
+
+PRODUCT INFORMATION
+
+Product: ${order.product}
+Size: ${order.size}
+Quantity: ${order.quantity}
+Price Per Item: $${order.price} USD
+Product Total: $${order.total} USD
+Shipping: ${order.shipping}
+
+CUSTOM MEASUREMENTS
+
+${order.measurements}
+
+ADDITIONAL INSTRUCTIONS
+
+${order.notes}
+
+Please contact me to confirm my order, payment instructions and delivery details.
+
+THE PRIOR LEATHER
+Email: ${BUSINESS_EMAIL}
+WhatsApp: +923244088310`;
+
+}
+
+/* SEND ORDER TO WHATSAPP */
+
+function sendWhatsAppOrder(){
+
+ const order=getCustomerOrder();
+
+ if(!order)return;
+
+ const message=createOrderMessage(order);
+
+ const whatsappURL=
+  "https://wa.me/"+WHATSAPP_NUMBER+
+  "?text="+encodeURIComponent(message);
+
+ window.open(whatsappURL,"_blank");
+
+}
+
+/* SEND ORDER BY EMAIL */
+
+function sendEmailOrder(){
+
+ const order=getCustomerOrder();
+
+ if(!order)return;
+
+ const message=createOrderMessage(order);
+
+ const subject=
+  "New Order Request - "+order.product;
+
+ const emailURL=
+  "mailto:"+BUSINESS_EMAIL+
+  "?subject="+encodeURIComponent(subject)+
+  "&body="+encodeURIComponent(message);
+
+ window.location.href=emailURL;
+
+}
+
 /* MOBILE MENU */
 
 function toggleMenu(){
+
  document.getElementById("navlinks").classList.toggle("open");
+
 }
 
 document.querySelectorAll(".navlinks a").forEach(a=>{
+
  a.addEventListener("click",()=>{
+
   document.getElementById("navlinks").classList.remove("open");
+
  });
+
 });
 
-/* FOOTER */
+/* FOOTER YEAR */
 
-document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("year").textContent=
+ new Date().getFullYear();
 
-document.getElementById("whatsapp-footer").href=
- `https://wa.me/${WHATSAPP_NUMBER}`;
+/* LOAD PRODUCTS */
 
 renderProducts();
 
