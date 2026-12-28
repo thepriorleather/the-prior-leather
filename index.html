@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -743,7 +744,7 @@ footer h4{
 
     <div class="order-total">
      <span>Product Order Total</span>
-     <strong id="order-total-price">$342 USD</strong>
+     <strong id="order-total-price">$220 USD</strong>
     </div>
 
     <div class="order-buttons">
@@ -784,6 +785,24 @@ const BUSINESS_EMAIL = "thepriorleather@gmail.com";
 const products = [
 
  /* MEN'S JACKETS */
+
+ {
+  category:"men",
+  name:"Premium Black Naplak Leather Biker Jacket",
+  price:220,
+  material:"New Zealand Dyed Naplak Sheepskin (0.9–1.1 mm)",
+  description:"Crafted from premium New Zealand dyed Naplak sheepskin, this men's biker jacket features a distinctive glossy crackle finish, smooth satin lining, durable silver zippers, and refined detailing. Designed for timeless style, comfort, and a bold luxury look. THE PRIOR LEATHER — CRAFTED FOR DISTINCTION.",
+  folder:"man leather jackets",
+  file:"first-image",
+  shippingIncluded:true,
+
+  galleryFiles:{
+   front:"images/products/man%20leather%20jackets/first%20image/front.jpeg",
+   back:"images/products/man%20leather%20jackets/first%20image/back.jpeg",
+   detail:"images/products/man%20leather%20jackets/first%20image/open%20front.jpeg",
+   other:"images/products/man%20leather%20jackets/first%20image/zip%20open.jpeg"
+  }
+ },
 
  {
   category:"men",
@@ -1137,8 +1156,8 @@ function openProduct(file){
 
    front:"FRONT VIEW",
    back:"BACK VIEW",
-   detail:"BRAND LABEL DETAIL",
-   other:"ADDITIONAL VIEW"
+   detail:"OPEN FRONT VIEW",
+   other:"ZIP OPEN VIEW"
 
   }[view] || view.toUpperCase()));
 
@@ -1183,8 +1202,6 @@ function openProduct(file){
 
  document.getElementById("order-total-price").textContent=
   "$"+currentProduct.price+" USD";
-
- // Reset customer form whenever a new product opens.
 
  document.getElementById("customer-order-form").reset();
 
